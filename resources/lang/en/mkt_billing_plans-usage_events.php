@@ -7,6 +7,8 @@ return [
 
     'mkt_billing_plans-usage_events.labels.fields.event_type' => 'Event Type',
     'mkt_billing_plans-usage_events.labels.fields.quantity' => 'Quantity',
+    'mkt_billing_plans-usage_events.labels.fields.amount' => 'Payment Amount',
+    'mkt_billing_plans-usage_events.labels.fields.currency' => 'Payment Currency',
     'mkt_billing_plans-usage_events.labels.fields.description' => 'Description',
     'mkt_billing_plans-usage_events.labels.fields.feature' => 'Feature',
 

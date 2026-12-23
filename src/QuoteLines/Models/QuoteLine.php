@@ -17,7 +17,7 @@ use Marktic\BillingPlans\AbstractBase\Models\BillingPlanRecord;
  * @property string|null $description
  * @property float $quantity
  * @property string|null $unit
- * @property int $unit_price
+ * @property int|null $unit_price null when there is no single price per unit
  * @property int $subtotal
  * @property string|null $period_start
  * @property string|null $period_end

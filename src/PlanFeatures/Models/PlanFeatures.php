@@ -21,6 +21,15 @@ class PlanFeatures extends BillingPlanRecordManager
     public const TABLE = 'mkt_billing_plan_features';
     public const CONTROLLER = 'mkt_billing_plans-plan_features';
 
+    protected function initRelations()
+    {
+        parent::initRelations();
+        $this->hasMany(
+            'PlanFeaturePrices',
+            ['class' => BillingPlansModels::planFeaturePricesClass(), 'fk' => 'plan_feature_id']
+        );
+    }
+
     protected function generateTable(): string
     {
         return PackageConfig::tableName(BillingPlansModels::PLAN_FEATURES, self::TABLE);
