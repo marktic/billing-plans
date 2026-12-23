@@ -7,6 +7,8 @@ return [
 
     'mkt_billing_plans-usage_events.labels.fields.event_type' => 'Tip eveniment',
     'mkt_billing_plans-usage_events.labels.fields.quantity' => 'Cantitate',
+    'mkt_billing_plans-usage_events.labels.fields.amount' => 'Valoare plată',
+    'mkt_billing_plans-usage_events.labels.fields.currency' => 'Monedă plată',
     'mkt_billing_plans-usage_events.labels.fields.description' => 'Descriere',
     'mkt_billing_plans-usage_events.labels.fields.feature' => 'Funcționalitate',
 

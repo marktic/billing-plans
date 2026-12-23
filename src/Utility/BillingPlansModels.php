@@ -8,6 +8,7 @@ use ByTIC\PackageBase\Utility\ModelFinder;
 use Marktic\BillingPlans\BillingPlansServiceProvider;
 use Marktic\BillingPlans\FeatureCategories\Models\FeatureCategories;
 use Marktic\BillingPlans\Features\Models\Features;
+use Marktic\BillingPlans\PlanFeaturePrices\Models\PlanFeaturePrices;
 use Marktic\BillingPlans\PlanFeatures\Models\PlanFeatures;
 use Marktic\BillingPlans\PlanPrices\Models\PlanPrices;
 use Marktic\BillingPlans\Plans\Models\Plans;
@@ -28,6 +29,7 @@ class BillingPlansModels extends ModelFinder
     public const FEATURE_CATEGORIES = 'feature_categories';
     public const FEATURES = 'features';
     public const PLAN_FEATURES = 'plan_features';
+    public const PLAN_FEATURE_PRICES = 'plan_feature_prices';
     public const USAGE_METERS = 'usage_meters';
     public const USAGE_EVENTS = 'usage_events';
     public const QUOTES = 'quotes';
@@ -81,6 +83,16 @@ class BillingPlansModels extends ModelFinder
     public static function planFeaturesClass(): string
     {
         return static::getModelsClass(self::PLAN_FEATURES, PlanFeatures::class);
+    }
+
+    public static function planFeaturePrices(): PlanFeaturePrices|RecordManager
+    {
+        return static::getModels(self::PLAN_FEATURE_PRICES, PlanFeaturePrices::class);
+    }
+
+    public static function planFeaturePricesClass(): string
+    {
+        return static::getModelsClass(self::PLAN_FEATURE_PRICES, PlanFeaturePrices::class);
     }
 
     public static function usageMeters(): UsageMeters|RecordManager

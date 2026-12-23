@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Marktic\BillingPlans;
 
-use Bytic\PackageBase\BaseBootableServiceProvider;
+use ByTIC\PackageBase\BaseBootableServiceProvider;
 use Marktic\BillingPlans\Utility\PackageConfig;
 
 /**
